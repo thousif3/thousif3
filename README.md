@@ -8,6 +8,8 @@ I report limits next to results, such as a 0.69 ROC-AUC on synthetic data, a cau
 
 I am looking for roles in AI and machine learning, product and business analysis, operations, and data analysis.
 
+Background: M.S., Indiana University Indianapolis; B.E., Chaitanya Bharathi Institute of Technology (Osmania University). Certified Scrum Master. Currently an event services facilities coordinator and a grader for Analysis of Algorithms (CSCI-C 455) at IU Indianapolis. Earlier, technical project lead at the Neural Nexus Club and chief placement coordinator at CBIT.
+
 [Website](https://thousifshaik.com) · [LinkedIn](https://www.linkedin.com/in/thousifuddin-shaik/)
 
 ## Featured projects
